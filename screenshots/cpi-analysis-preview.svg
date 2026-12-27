@@ -15,8 +15,8 @@
 <text x="315" y="315" font-size="19" fill="#52627a">Food category</text>
 <text x="655" y="198" font-size="24" font-weight="700">Year-over-Year Inflation</text>
 <text x="655" y="238" font-size="17" fill="#52627a">Annual trend analysis · 2017–2023</text>
-<path d="M680 340 L760 315 L840 300 L920 275 L1000 245 L1080 280" fill="none" stroke="#2784c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#2784c7"><circle cx="680" cy="340" r="6"/><circle cx="760" cy="315" r="6"/><circle cx="840" cy="300" r="6"/><circle cx="920" cy="275" r="6"/><circle cx="1000" cy="245" r="6"/><circle cx="1080" cy="280" r="6"/></g>
+<path d="M680 330 C790 325 850 290 930 270 S1030 240 1080 285" fill="none" stroke="#2784c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
 <text x="655" y="370" font-size="16" fill="#52627a">Reported peak: 2022 · Decline: 2023</text>
 <text x="85" y="480" font-size="24" font-weight="700">Food Category Price Change</text>
 <text x="85" y="520" font-size="17" fill="#52627a">Highest reported increase</text>
