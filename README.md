@@ -73,7 +73,7 @@ The visual below summarizes the main analysis areas covered in the Excel workboo
 
 <div align="center">
 
-![Indian CPI project visual preview](./screenshots/cpi-analysis-preview.svg)
+![Indian CPI project visual preview](https://raw.githubusercontent.com/Barkatulla7424/indian_cpi_inflation/main/screenshots/cpi-analysis-preview.svg)
 
 </div>
 
