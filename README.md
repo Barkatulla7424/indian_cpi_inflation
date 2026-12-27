@@ -67,6 +67,16 @@ CPI Data (2017–2023)
   Insights & PDF Report
 ```
 
+## 📸 Visual Project Preview
+
+The visual below summarizes the main analysis areas covered in the Excel workbook.
+
+<div align="center">
+
+![Indian CPI project visual preview](./screenshots/cpi-analysis-preview.svg)
+
+</div>
+
 ## 📈 Key Findings
 
 The following findings are summarized from the existing project documentation:
